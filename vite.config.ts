@@ -13,7 +13,7 @@ export default defineConfig({
 	plugins: [
 		react({ plugins: [linguiMacroSwcPlugin()] }),
 		lingui(),
-		UnoCSS(),
+		UnoCSS({ inspector: false }),
 		adonisjs({
 			entryPoints: ['inertia/app.tsx'],
 			reload: ['resources/views/**/*.edge'],
